@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Game development projects by Bal Kumari">
+  <title>Game Development Projects | Bal Kumari</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="category-page">
+  <header class="header">
+    <a class="logo" href="index.html" aria-label="Go to home">BK<span>.</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#work">Work</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="category-page-hero section">
+      <div>
+        <p class="eyebrow">02 / Game Development</p>
+        <h1>Game Development <em>Projects.</em></h1>
+        <p>Fun and interactive browser games focused on smooth controls, clear visuals and engaging gameplay.</p>
+      </div>
+    </section>
+
+    <section class="category-page-projects section">
+      <a class="category-back-link" href="index.html#work">← Back to all projects</a>
+      <div class="section-label">03 / Selected game projects</div>
+
+      <div class="project-page-grid">
+        <article class="project-card">
+          <div class="project-visual visual-game">
+            <span class="project-number">01</span>
+            <div class="game-preview" aria-hidden="true">
+              <span class="game-player"></span>
+              <span class="game-enemy"></span>
+              <span class="game-score">Score 000</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Arcade Game</h3>
+              <p>Browser game · Coming soon</p>
+            </div>
+            <div class="project-actions">
+              <button class="view-project-button" type="button" data-project-title="Arcade Game" data-project-description="A browser arcade game with a focused score system and engaging interactive gameplay."><span>View details</span><span aria-hidden="true">↗</span></button>
+              <button class="download-project-button" type="button" data-download-title="Arcade Game" data-download-description="A browser arcade game with a focused score system and engaging interactive gameplay.">Download</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual visual-game">
+            <span class="project-number">02</span>
+            <div class="game-preview" aria-hidden="true">
+              <span class="game-player"></span>
+              <span class="game-enemy"></span>
+              <span class="game-score">Level 01</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Space Dodger</h3>
+              <p>Action game · Coming soon</p>
+            </div>
+            <div class="project-actions">
+              <button class="view-project-button" type="button" data-project-title="Space Dodger" data-project-description="A fast action game where players dodge obstacles and survive for the highest score."><span>View details</span><span aria-hidden="true">↗</span></button>
+              <button class="download-project-button" type="button" data-download-title="Space Dodger" data-download-description="A fast action game where players dodge obstacles and survive for the highest score.">Download</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual visual-game">
+            <span class="project-number">03</span>
+            <div class="game-preview" aria-hidden="true">
+              <span class="game-player"></span>
+              <span class="game-enemy"></span>
+              <span class="game-score">Best 000</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Memory Game</h3>
+              <p>Puzzle game · Coming soon</p>
+            </div>
+            <div class="project-actions">
+              <button class="view-project-button" type="button" data-project-title="Memory Game" data-project-description="A puzzle game designed to improve memory through visual matching and increasing difficulty."><span>View details</span><span aria-hidden="true">↗</span></button>
+              <button class="download-project-button" type="button" data-download-title="Memory Game" data-download-description="A puzzle game designed to improve memory through visual matching and increasing difficulty.">Download</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="project-modal" aria-labelledby="project-modal-title">
+    <button class="project-modal-close" type="button" aria-label="Close project details">×</button>
+    <div class="project-modal-image" aria-hidden="true"></div>
+    <div class="project-modal-copy">
+      <p class="eyebrow">Project details</p>
+      <h2 id="project-modal-title"></h2>
+      <p id="project-modal-description"></p>
+    </div>
+  </dialog>
+  <script src="project-details.js"></script>
+</body>
+</html>

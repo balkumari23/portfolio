@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Web development projects by Bal Kumari">
+  <title>Web Development Projects | Bal Kumari</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="category-page">
+  <header class="header">
+    <a class="logo" href="index.html" aria-label="Go to home">BK<span>.</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#work">Work</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="category-page-hero section">
+      <div>
+        <p class="eyebrow">01 / Web Development</p>
+        <h1>Web Development <em>Projects.</em></h1>
+        <p>Responsive websites and interactive browser experiences built with modern HTML, CSS and JavaScript.</p>
+      </div>
+    </section>
+
+    <section class="category-page-projects section">
+      <a class="category-back-link" href="index.html#work">← Back to all projects</a>
+      <div class="section-label">03 / Selected web projects</div>
+
+      <div class="project-page-grid">
+        <article class="project-card">
+          <div class="project-visual visual-one">
+            <span class="project-number">01</span>
+            <div class="portfolio-preview" aria-hidden="true">
+              <div class="preview-top"><span></span><span></span><span></span></div>
+              <div class="preview-body">
+                <div class="preview-copy"><span></span><span></span><span></span></div>
+                <div class="preview-3d"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Balkumari Portfolio</h3>
+              <p>Responsive portfolio · HTML, CSS & Three.js</p>
+            </div>
+            <div class="project-actions">
+              <button class="view-project-button" type="button" data-project-title="Balkumari Portfolio" data-project-description="A responsive creative portfolio built with HTML, CSS and Three.js."><span>View details</span><span aria-hidden="true">↗</span></button>
+              <button class="download-project-button" type="button" data-download-title="Balkumari Portfolio" data-download-description="A responsive creative portfolio built with HTML, CSS and Three.js.">Download</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual visual-three">
+            <span class="project-number">02</span>
+            <div class="typing-preview" aria-hidden="true">
+              <div class="typing-screen">
+                <span>Practice typing</span>
+                <p>Typing makes your work faster and more accurate.</p>
+                <div class="typing-cursor"></div>
+              </div>
+              <div class="keyboard">
+                <span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Typing Practice</h3>
+              <p>Fast & accurate typing practice</p>
+            </div>
+            <div class="project-actions">
+              <button class="view-project-button" type="button" data-project-title="Typing Practice" data-project-description="A fast and accurate typing practice experience for improving speed and keyboard skills."><span>View details</span><span aria-hidden="true">↗</span></button>
+              <button class="download-project-button" type="button" data-download-title="Typing Practice" data-download-description="A fast and accurate typing practice experience for improving speed and keyboard skills.">Download</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual visual-one">
+            <span class="project-number">03</span>
+            <div class="portfolio-preview" aria-hidden="true">
+              <div class="preview-top"><span></span><span></span><span></span></div>
+              <div class="preview-body">
+                <div class="preview-copy"><span></span><span></span><span></span></div>
+                <div class="preview-3d"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Modern Landing Page</h3>
+              <p>Landing page · HTML, CSS & JavaScript</p>
+            </div>
+            <div class="project-actions">
+              <button class="view-project-button" type="button" data-project-title="Modern Landing Page" data-project-description="A clean, modern landing page built with HTML, CSS and JavaScript for a strong first impression."><span>View details</span><span aria-hidden="true">↗</span></button>
+              <button class="download-project-button" type="button" data-download-title="Modern Landing Page" data-download-description="A clean, modern landing page built with HTML, CSS and JavaScript for a strong first impression.">Download</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="project-modal" aria-labelledby="project-modal-title">
+    <button class="project-modal-close" type="button" aria-label="Close project details">×</button>
+    <div class="project-modal-image" aria-hidden="true"></div>
+    <div class="project-modal-copy">
+      <p class="eyebrow">Project details</p>
+      <h2 id="project-modal-title"></h2>
+      <p id="project-modal-description"></p>
+    </div>
+  </dialog>
+  <script src="project-details.js"></script>
+</body>
+</html>
